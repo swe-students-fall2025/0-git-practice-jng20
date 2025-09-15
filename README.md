@@ -11,3 +11,7 @@ What made me uncomfortable was the thought that one day I would have to be as in
 
 
 Still, even though I felt I had nowhere near the depth of knowledge required, my manager reassured me that I was doing great work for someone tackling completely new tech stacks. That gave me hope that, eventually, I’ll progress into a senior engineer.
+
+# Comments
+
+@xl4624: I had the same experience during my first internship. I came in right after Intro to Computer Science and had literally zero clue about git, didn't know how to use my IDE beyond as a text editor, and felt like I was a burden on the team. My mentor was a staff engineer, but many of the skills I noticed he excelled at were also listed in the senior engineer article. Specifically being curious about tools: he was very comfortable in the terminal (reverse search, autocomplete), knew how to use his IDE (grep, search files, goto definition, goto references), and was excited to try out new tools (this was back in 2023 when ChatGPT was still relatively unknown). His mentorship and growth mentality has stuck with me even after 2 years and I strive to be as good as a software engineer as my mentor one day.
